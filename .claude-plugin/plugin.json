@@ -1,0 +1,10 @@
+{
+  "name": "terminal-status",
+  "description": "Dynamic terminal title updates showing current task and action, with star indicator when Claude is waiting for input",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jacob Kirsch"
+  },
+  "license": "MIT",
+  "keywords": ["terminal", "status", "workflow", "vscode"]
+}
